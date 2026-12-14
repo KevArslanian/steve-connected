@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fd">
+  <meta name="robots" content="noindex">
+  <title>Steve | Full-stack developer</title>
+  <link rel="icon" href="assets/cursor.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/bit.css">
+  <script defer src="/bit-art.js"></script>
+  <script defer src="/bit.js"></script>
+  <script src="/calendar.js" defer></script>
+  <script src="/content.js" defer></script>
+  <script src="/bind.js" defer></script>
+  <script src="/vendor/gsap.min.js" defer></script>
+  <script src="/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="lake.js" defer></script>
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="/calendar.css">
+  <script defer src="/connection.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></symbol>
+    <symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 8v8m0 0c0-6 12-1 12-7"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="header">
+    <div class="container bar">
+      <a class="logo" href="#top" aria-label="Steve, back to top"><img src="assets/steve.svg" alt="Steve"><span></span></a>
+      <nav id="menu" aria-label="Main">
+        <a href="#experience">experience</a>
+        <a href="#skills">skills</a>
+        <a href="#work">work</a>
+        <a href="#certs">certs</a>
+        <a href="#contact">contact</a>
+        <a href="/track/">track</a>
+      </nav>
+      <div class="tools">
+        <a class="available" href="#contact">Available for work</a>
+        <a class="game-link" href="/game/">
+          <svg viewBox="0 0 22 15" aria-hidden="true"><path fill-rule="evenodd" d="M3 0h5v1h6V0h5v2h2v4h1v7h-2v2h-3v-2h-2v-2H7v2H5v2H2v-2H0V6h1V2h2zm2 3v2H3v2h2v2h2V7h2V5H7V3zm11 1v2h2V4zm-3 3v2h2V7z"/></svg>
+          Play game
+        </a>
+        <button type="button" class="motion icon-btn" aria-label="Turn off motion" title="Turn off motion"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+        <button type="button" id="menu-button" class="icon-btn" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><svg aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+    <div class="read-line" aria-hidden="true"></div>
+    <div class="walker" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section id="about" class="hero container" aria-labelledby="title">
+      <div class="intro">
+        <p class="command">$ cat about.txt <span id="bit-home"></span></p>
+        <h1 id="title">I build software<br>that <span class="mark"><img src="assets/ships.svg" alt="ships."></span></h1>
+        <p class="bio"></p>
+        <div class="actions">
+          <a class="button solid" href="assets/Steve-CV.pdf" download="Steve-CV.pdf"><svg aria-hidden="true"><use href="#download"/></svg>Download CV</a>
+          <a class="button" href="#work">See my work<svg aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+        <dl class="numbers">
+          <div><dt>years building</dt><dd>5+</dd></div>
+          <div><dt>featured projects</dt><dd>3</dd></div>
+          <div><dt>certifications</dt><dd>4</dd></div>
+        </dl>
+      </div>
+      <div class="console-slot">
+        <section class="terminal" aria-label="Interactive portfolio terminal">
+          <div class="titlebar">
+            <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>steve@portfolio: ~</span>
+            <button type="button" class="icon-btn" id="expand-button" aria-label="Expand terminal" title="Expand terminal"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+          </div>
+          <div class="landscape night" aria-hidden="true">
+            <img src="assets/night-sky.png" alt="">
+            <img src="assets/night-range.png" alt="">
+            <img src="assets/night-shore.png" alt="">
+            <img src="assets/night-title.png" alt="">
+          </div>
+          <div class="shell">
+            <div class="history" tabindex="0" role="log" aria-label="Command history">
+              <p>whoami</p>
+              <div>Full-stack dev · Jakarta, ID</div>
+              <p>stack --top</p>
+              <div>TypeScript · React · Node.js</div>
+              <p>now</p>
+              <div>Building <a href="#work">DeployKit</a></div>
+            </div>
+            <form id="prompt" autocomplete="off">
+              <label for="input" aria-label="Portfolio command">$</label>
+              <div class="input-line">
+                <input id="input" name="command" maxlength="48" aria-label="Portfolio command" spellcheck="false" autocapitalize="off" enterkeyhint="go" placeholder=" ">
+                <span class="hint" aria-hidden="true">Type 'help' for commands</span>
+              </div>
+              <button type="submit" aria-label="Run command"><svg aria-hidden="true"><path d="M20 5v10H4m6-6-6 6 6 6"/></svg></button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </section>
+    <div class="status-strip">
+      <div class="container">
+        <p><svg aria-hidden="true"><use href="#branch"/></svg><span>now:</span> DeployKit</p>
+        <p><svg aria-hidden="true"><use href="#stack"/></svg><span>stack:</span> React + Node.js</p>
+        <p><svg aria-hidden="true"><use href="#clock"/></svg><span>timezone:</span> UTC+7</p>
+        <p><svg aria-hidden="true"><use href="#pin"/></svg><span>open to:</span> Remote / On-site</p>
+      </div>
+    </div>
+    <section class="container experience block" id="experience" aria-labelledby="exp-heading">
+      <div class="career">
+        <p class="command">// career growth</p>
+        <h2 id="exp-heading">Experience</h2>
+        <p>I started with online stores. Today I build the tools developers use to release them.</p>
+        <div class="steps" aria-hidden="true">
+          <i></i><i></i><i></i><i class="active"></i>
+          <img src="assets/flag.png" alt="" width="36" height="44">
+        </div>
+        <a class="inline" href="assets/Steve-CV.pdf" download="Steve-CV.pdf">Full CV (PDF)<svg aria-hidden="true"><use href="#download"/></svg></a>
+      </div>
+      <ol class="timeline"></ol>
+    </section>
+    <section id="skills" class="container block" aria-labelledby="skill-heading">
+      <div class="section-head">
+        <h2 id="skill-heading">What I work with</h2>
+        <p>Self-assessed, out of 5</p>
+      </div>
+      <div class="skills-list"></div>
+      <div class="activity">
+        <div class="section-head">
+          <h3>Code activity</h3>
+          <p>Sample data · 2026</p>
+        </div>
+        <figure>
+          <div class="calendar" role="img" aria-label="Sample contribution calendar for 2026"></div>
+          <figcaption>
+            <span id="day-info" aria-live="polite"></span>
+            <span class="key">Less <i></i><i></i><i></i><i></i><i></i> More</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="container block" id="work" aria-labelledby="work-heading">
+      <div class="section-head"><h2 id="work-heading">Selected work</h2><p>3 sample projects</p></div>
+      <div class="projects"></div>
+    </section>
+    <section id="certs" class="container block" aria-labelledby="cert-heading">
+      <p class="command">$ ls ~/certs</p>
+      <div class="section-head"><h2 id="cert-heading">Certificates</h2><p>Sample credentials · newest first</p></div>
+      <div id="credentials"></div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div class="contact-copy">
+        <a class="logo" href="#top" aria-label="Back to Steve’s introduction"><img src="assets/steve.svg" alt="Steve"><span></span></a>
+        <h2>Have a project in mind?</h2>
+        <div class="email">
+          <a class="inline" href="mailto:steve@example.com">steve@example.com<svg aria-hidden="true"><use href="#out"/></svg></a>
+          <button type="button" class="icon-btn" id="copy-button" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <span role="status" id="copy-status"></span>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#certs">Certificates</a>
+      </nav>
+      <div class="footer-links">
+        <a class="inline" href="/game/">Play Steve Quest</a>
+        <a class="inline" href="/track/">Client tracker</a>
+        <a class="inline" href="#top">Back to top<svg aria-hidden="true"><use href="#up"/></svg></a>
+        <a class="inline" href="assets/Steve-CV.pdf" download="Steve-CV.pdf">Download CV<svg aria-hidden="true"><use href="#download"/></svg></a>
+      </div>
+    </div>
+    <div class="landscape day" aria-hidden="true">
+      <img src="assets/day-sky.png" loading="lazy" alt=""><img src="assets/day-range.png" loading="lazy" alt=""><img src="assets/day-shore.png" loading="lazy" alt="">
+    </div>
+    <div class="credits"><div class="container"><span>© 2026 Steve</span><span>Demo portfolio · All profile details and contact information are illustrative.</span></div></div>
+  </footer>
+  <dialog id="terminal-dialog" aria-label="Expanded terminal"></dialog>
+  <dialog id="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-bar"><span>Project details</span><button type="button" class="icon-btn" aria-label="Close project"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <div class="case"></div>
+  </dialog>
+</body>
+</html>

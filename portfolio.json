@@ -1,0 +1,193 @@
+{
+  "profile": {
+    "name": "Steve",
+    "role": "Full-stack developer",
+    "location": "Jakarta, Indonesia",
+    "bio": "I build tools that help teams deploy code and track down bugs.",
+    "years": "5+",
+    "email": "steve@example.com",
+    "open": "Remote / On-site",
+    "now": "DeployKit",
+    "timezone": "UTC+7",
+    "story": "I started with online stores. Today I build the tools developers use to release them.",
+    "cv": "/assets/Steve-CV.pdf"
+  },
+  "projects": [
+    {
+      "id": "p0",
+      "title": "DeployKit",
+      "summary": "A release dashboard that lets engineers compare builds, inspect logs and roll back a deployment.",
+      "image": "/assets/deploykit.png",
+      "tags": "React, Node.js, PostgreSQL",
+      "problem": "To find the cause of a failed release, engineers had to match job numbers across several tools.",
+      "detail": "I linked each build to its commit and environment. The dashboard streams logs as the build runs and keeps the last stable version visible. A rollback asks the engineer to confirm both the service and the target version.",
+      "url": ""
+    },
+    {
+      "id": "p1",
+      "title": "Pulse",
+      "summary": "A status page that gives support staff a live view of service outages.",
+      "image": "/assets/pulse.png",
+      "tags": "Next.js, Redis",
+      "problem": "Support staff often heard about outages from customers before they heard from engineering.",
+      "detail": "I built a background worker to check each service and group repeated failures into one incident. The status page shows the affected services and the most recent update. During a connection failure, it marks the last reading as stale.",
+      "url": ""
+    },
+    {
+      "id": "p2",
+      "title": "Slot",
+      "summary": "A shared calendar where studios manage appointments and customers reschedule online.",
+      "image": "/assets/slot.png",
+      "tags": "React, TypeScript, PostgreSQL",
+      "problem": "Two customers could request the same appointment while the studio owner was away from the phone.",
+      "detail": "I added a temporary hold while a customer checks out. A database constraint prevents overlapping bookings. When a hold expires, the calendar offers the next available times without losing the customer’s details.",
+      "url": ""
+    }
+  ],
+  "certificates": [
+    {
+      "id": "c0",
+      "title": "Cloud Application Development",
+      "issuer": "Cloud Academy",
+      "date": "Oct 2026",
+      "detail": "Covered container builds, release checks and deployment recovery.",
+      "url": ""
+    },
+    {
+      "id": "c1",
+      "title": "Web Accessibility",
+      "issuer": "Open Web Lab",
+      "date": "May 2025",
+      "detail": "Covered semantic HTML, keyboard navigation and screen reader testing.",
+      "url": ""
+    },
+    {
+      "id": "c2",
+      "title": "PostgreSQL for Developers",
+      "issuer": "Data Workshop",
+      "date": "Aug 2024",
+      "detail": "Covered schema design, query plans and transactions.",
+      "url": ""
+    },
+    {
+      "id": "c3",
+      "title": "Frontend Development with React",
+      "issuer": "Open Web Lab",
+      "date": "Mar 2023",
+      "detail": "Covered component design, state management and testing.",
+      "url": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "e0",
+      "title": "Senior Full-Stack Developer",
+      "company": "Northline Labs",
+      "date": "2025 – now",
+      "location": "Jakarta / Remote",
+      "detail": "Built a release dashboard that shows which version of each service is running.\nAdded checks that catch missing settings before a deployment starts.",
+      "tags": "TypeScript, React, Node.js, PostgreSQL"
+    },
+    {
+      "id": "e1",
+      "title": "Full-Stack Developer",
+      "company": "Orbit Works",
+      "date": "2023 – 2025",
+      "location": "Bandung",
+      "detail": "Connected order tracking to a shared inventory system for retail stores.\nBuilt a live status page so support could spot failed deliveries.",
+      "tags": "Next.js, Node.js, Redis"
+    },
+    {
+      "id": "e2",
+      "title": "Freelance Developer",
+      "company": "Independent",
+      "date": "2022 – 2023",
+      "location": "Remote",
+      "detail": "Built booking and payment flows for local studios.\nGave owners a weekly view of bookings and cancellations.",
+      "tags": "React, TypeScript, PostgreSQL"
+    },
+    {
+      "id": "e3",
+      "title": "Frontend Intern",
+      "company": "Sora Studio",
+      "date": "2021 – 2022",
+      "location": "Jakarta",
+      "detail": "Turned storefront designs into responsive product pages.\nTested cart and checkout flows on phones and with a keyboard.",
+      "tags": "JavaScript, HTML, CSS"
+    }
+  ],
+  "skills": [
+    {
+      "id": "s0",
+      "title": "TypeScript",
+      "group": "frontend",
+      "level": 5
+    },
+    {
+      "id": "s1",
+      "title": "React",
+      "group": "frontend",
+      "level": 5
+    },
+    {
+      "id": "s2",
+      "title": "Next.js",
+      "group": "frontend",
+      "level": 4
+    },
+    {
+      "id": "s3",
+      "title": "CSS",
+      "group": "frontend",
+      "level": 4
+    },
+    {
+      "id": "s4",
+      "title": "Node.js",
+      "group": "backend",
+      "level": 5
+    },
+    {
+      "id": "s5",
+      "title": "PostgreSQL",
+      "group": "backend",
+      "level": 4
+    },
+    {
+      "id": "s6",
+      "title": "Redis",
+      "group": "backend",
+      "level": 4
+    },
+    {
+      "id": "s7",
+      "title": "Python",
+      "group": "backend",
+      "level": 3
+    },
+    {
+      "id": "s8",
+      "title": "Git",
+      "group": "tools",
+      "level": 5
+    },
+    {
+      "id": "s9",
+      "title": "Docker",
+      "group": "tools",
+      "level": 4
+    },
+    {
+      "id": "s10",
+      "title": "GitHub Actions",
+      "group": "tools",
+      "level": 4
+    },
+    {
+      "id": "s11",
+      "title": "AWS",
+      "group": "tools",
+      "level": 3
+    }
+  ]
+}
